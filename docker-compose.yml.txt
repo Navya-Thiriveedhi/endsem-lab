@@ -1,0 +1,12 @@
+version: '3'
+services:
+  frontend:
+    build: ./carrental-frontend-main
+    ports:
+      - "3000:3000"
+
+  backend:
+    build: ./carrental-backend-main
+    ports:
+      - "8080:8080"
+
